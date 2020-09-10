@@ -1,4 +1,4 @@
-##role'a dice
+## roll'a dice
 #include "SevSeg.h
 SevSeg sevseg;
 
